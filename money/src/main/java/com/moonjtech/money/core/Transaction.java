@@ -14,4 +14,8 @@ public record Transaction(LocalDate date, String name, long amountSen, Direction
         Objects.requireNonNull(paymentMethod, "paymentMethod");
         Objects.requireNonNull(category, "category");
     }
+
+    public void calculateTransaction(){
+        // 
+    }
 }
